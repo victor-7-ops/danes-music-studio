@@ -2,7 +2,7 @@
 
 Rehearsal and recording room booking system for Danes Music Studio, Pardo, Cebu City. Customers book a session online, pay a deposit or the full amount via GCash QR / bank transfer, and upload a screenshot as proof of payment. Once the studio verifies the payment, the booking is confirmed, a confirmation email goes out, and the session is pushed to the studio's Google Calendar.
 
-For the full current state of the system — architecture, security audit history, known deferrals — see [PROJECT_DOCUMENTATION.md](PROJECT_DOCUMENTATION.md).
+> **TODO:** This README previously linked to `PROJECT_DOCUMENTATION.md` for architecture, security audit history, and known deferrals, but that file is not present in the repository (no commit ever added it). Either restore it from wherever it was authored, or remove the remaining reference below once confirmed gone for good.
 
 ## Stack
 
@@ -110,4 +110,4 @@ Deployed on Vercel. Set every environment variable above as a Vercel project env
 - Shared booking-action logic (`src/lib/bookingOps/confirmPayment.ts`, `cancelBooking.ts`) is used by both the admin dashboard and the Telegram webhook, so both enforce identical rules.
 - Money is always integer centavos. Scheduling is always Asia/Manila time.
 
-See [PROJECT_DOCUMENTATION.md](PROJECT_DOCUMENTATION.md) for the full picture, including audit history and known deferred work.
+`PROJECT_DOCUMENTATION.md` (referenced above) is missing from this repository — see the TODO near the top of this file.
